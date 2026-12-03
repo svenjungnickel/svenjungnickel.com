@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/config-conventional": "^21.3.0",
     "@lhci/cli": "^0.16.1",
     "@nuxt/devtools": "^4.2.0",
     "@nuxt/test-utils": "^4.4.0",
