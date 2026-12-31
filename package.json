@@ -22,7 +22,7 @@
     "lhci:desktop": "lhci autorun --collect.settings.preset=desktop"
   },
   "dependencies": {
-    "@nuxt/content": "^3.17.0",
+    "@nuxt/content": "^3.17.1",
     "@nuxt/image": "^2.2.1",
     "core-js": "^3.52.0",
     "nuxt": "^4.7.1",
